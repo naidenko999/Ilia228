@@ -1,0 +1,118 @@
+body{
+font-family:Segoe UI;
+background:linear-gradient(135deg,#ffd6e7,#fff6cc);
+display:flex;
+flex-direction:column;
+align-items:center;
+padding:40px;
+text-align:center;
+overflow-x:hidden;
+}
+
+h1{
+color:#d6336c;
+font-size:40px;
+animation: titleGlow 3s infinite alternate;
+}
+
+.subtitle{
+margin-bottom:30px;
+font-size:18px;
+color:#555;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+input,select{
+padding:12px;
+margin:10px;
+border-radius:10px;
+border:2px solid #ff9bb3;
+font-size:16px;
+}
+
+button{
+background:#ff4d88;
+color:white;
+border:none;
+padding:14px 24px;
+border-radius:12px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#d6336c;
+}
+
+#output{
+margin-top:40px;
+padding:25px;
+font-size:20px;
+background:#fff0f6;
+border-radius:15px;
+max-width:400px;
+opacity:0;
+transform:scale(0.8);
+}
+
+#output.show{
+animation:pop 0.6s forwards;
+}
+
+.flowers{
+font-size:30px;
+margin-top:30px;
+animation: float 4s infinite ease-in-out;
+}
+
+/* Конфетти */
+
+.confetti{
+position:fixed;
+top:-10px;
+width:10px;
+height:10px;
+border-radius:50%;
+animation:fall linear;
+}
+
+@keyframes fall{
+0%{transform:translateY(0)}
+100%{transform:translateY(100vh) rotate(360deg)}
+}
+
+/* Сердечки */
+
+.heart{
+position:fixed;
+top:-20px;
+animation:fall linear;
+}
+
+/* Анимации */
+
+@keyframes pop{
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0)}
+}
+
+@keyframes titleGlow{
+from{text-shadow:0 0 5px #ff99bb}
+to{text-shadow:0 0 20px #ff3385}
+}
